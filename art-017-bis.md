@@ -1,6 +1,6 @@
 ## Art. 17-bis.
 
-1. Le violazioni alle disposizioni di cui agli articoli 59, 60, 75, 76, se il fatto e' commesso contro il divieto dell'autorita', 86, 87, 101, 104, 111, 115, 120, comma secondo, limitatamente alle operazioni diverse da quelle indicate nella tabella, 121, 123, 124 e 135, comma quinto, limitatamente alle operazioni diverse da quelle indicate nella tabella, sono soggette alla sanzione amministrativa del pagamento di una somma da lire un milione a lire sei milioni.
+1. Le violazioni alle disposizioni di cui agli articoli 59, 60, 75, 76, se il fatto e' commesso contro il divieto dell'autorita', 86, 87, 101, 104, 111, 115, 120, comma secondo, limitatamente alle operazioni diverse da quelle indicate nella tabella, 121, ... 124 e 135, comma quinto, limitatamente alle operazioni diverse da quelle indicate nella tabella, sono soggette alla sanzione amministrativa del pagamento di una somma da lire un milione a lire sei milioni.
 
 2. La stessa sanzione si applica a chiunque, ottenuta una delle autorizzazioni previste negli articoli indicati nel comma 1, viola le disposizioni di cui agli articoli 8 e 9.
 
