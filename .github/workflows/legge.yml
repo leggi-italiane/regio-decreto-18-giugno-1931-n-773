@@ -1,0 +1,20 @@
+name: legge
+on:
+  schedule: [{cron: "52 6 * * *"}]
+  workflow_dispatch:
+concurrency: {group: legge}
+permissions: {contents: write}
+jobs:
+  notte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with: {repository: feder-cr/lawreplay, path: motore}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Che cosa è cambiato, come commit
+        run: |
+          git clone --bare --depth 1 --no-single-branch "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" legge
+          cd motore && python -m lawreplay nation it law "${{ github.event.repository.name }}" ../legge
+      - run: git -C legge push --atomic origin main state
