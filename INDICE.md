@@ -74,6 +74,7 @@
 - [Art. 68.](art-068.md)
 - [Art. 69.](art-069.md)
 - [Art. 71.](art-071.md)
+- [Art. 75-bis.](art-075-bis.md)
 - [Art. 77.](art-077.md)
 - [Art. 78.](art-078.md)
 - [Art. 80.](art-080.md)
