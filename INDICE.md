@@ -148,7 +148,6 @@
 - [Art. 153.](art-153.md)
 - [Art. 154.](art-154.md)
 - [Art. 155.](art-155.md)
-- [Art. 156.](art-156.md)
 - [Art. 157.](art-157.md)
 - [Art. 158.](art-158.md)
 - [Art. 159.](art-159.md)
