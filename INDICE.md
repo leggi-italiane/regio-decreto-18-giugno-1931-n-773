@@ -65,7 +65,6 @@
 - [Art. 57.](art-057.md)
 - [Art. 58.](art-058.md)
 - [Art. 59.](art-059.md)
-- [Art. 60.](art-060.md)
 - [Art. 61.](art-061.md)
 - [Art. 62.](art-062.md)
 - [Art. 63.](art-063.md)
