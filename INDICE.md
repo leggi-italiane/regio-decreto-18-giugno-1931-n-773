@@ -146,7 +146,6 @@
 - [Art. 147.](art-147.md)
 - [Art. 148.](art-148.md)
 - [Art. 149.](art-149.md)
-- [Art. 151.](art-151.md)
 - [Art. 153.](art-153.md)
 - [Art. 154.](art-154.md)
 - [Art. 155.](art-155.md)
