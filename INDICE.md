@@ -81,7 +81,6 @@
 - [Art. 76.](art-076.md)
 - [Art. 77.](art-077.md)
 - [Art. 78.](art-078.md)
-- [Art. 79.](art-079.md)
 - [Art. 80.](art-080.md)
 - [Art. 81.](art-081.md)
 - [Art. 82.](art-082.md)
