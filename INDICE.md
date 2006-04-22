@@ -80,6 +80,7 @@
 - [Art. 80.](art-080.md)
 - [Art. 82.](art-082.md)
 - [Art. 85.](art-085.md)
+- [Art. 85-bis.](art-085-bis.md)
 - [Art. 86.](art-086.md)
 - [Art. 87.](art-087.md)
 - [Art. 88.](art-088.md)
