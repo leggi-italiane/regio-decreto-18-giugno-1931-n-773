@@ -100,7 +100,6 @@
 - [Art. 104.](art-104.md)
 - [Art. 105.](art-105.md)
 - [Art. 106.](art-106.md)
-- [Art. 107.](art-107.md)
 - [Art. 108.](art-108.md)
 - [Art. 109.](art-109.md)
 - [Art. 110.](art-110.md)
