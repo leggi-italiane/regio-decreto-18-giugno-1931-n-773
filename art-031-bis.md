@@ -4,7 +4,7 @@
 
 Del mandato e' data comunicazione alla questura competente per territorio.
 
-2. Ogni operatore autorizzato deve comunicare, l'ultimo giorno del mese, all'autorita' che ha rilasciato la licenza un resoconto dettagliato delle singole operazioni effettuate nel corso dello stesso mese. Il resoconto puo' essere trasmesso anche all'indirizzo di posta elettronica certificata della medesima autorita'.
+2. Ogni operatore autorizzato deve comunicare, l'ultimo giorno del mese, all'autorita' che ha rilasciato la licenza un resoconto dettagliato delle singole operazioni effettuate nel corso dello stesso mese. Il resoconto puo' essere trasmesso anche all'indirizzo di posta elettronica certificata della medesima autorita'.L'operatore, nel caso in cui abbia la materiale disponibilita' delle armi o delle munizioni, e' obbligato alla tenuta del registro di cui, rispettivamente, agli articoli 35 e 55, nonche' ad effettuare le relative annotazioni concernenti le operazioni eseguite.
 
 3. La mancata comunicazione puo' comportare, in caso di prima violazione, la sospensione e, in caso di recidiva, la sospensione o la revoca della licenza.
 
